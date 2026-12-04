@@ -52,3 +52,9 @@
 Общей базы и синхронизации между сотрудниками нет.
 
 Проверки: `python -m unittest discover -s tests -v`.
+
+Сборка Windows EXE: установите PyInstaller в окружение с PySide6 и выполните
+`python -m PyInstaller --noconfirm --clean GuidSearch.spec`.
+Файл `dist/GuidSearch.exe` запускается без консоли. Данные не встраиваются в EXE:
+рядом с ним должны находиться `data/`, `assets/`, а при переносе локальных проектов —
+также `projects.json` и `projects/`.
