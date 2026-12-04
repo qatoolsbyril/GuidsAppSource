@@ -288,15 +288,6 @@
     "created_at": "2025-11-23T13:01:07.233280+00:00"
   },
   {
-    "guid": "4be76329-3d52-47b4-bbc9-0e5bddd1782c",
-    "name": "Bow Angel",
-    "category": "Standart",
-    "subcategory": null,
-    "type": "bow",
-    "icon_path": "assets/icons/Standart/4be76329-3d52-47b4-bbc9-0e5bddd1782c.png",
-    "created_at": "2025-11-23T13:02:14.964727+00:00"
-  },
-  {
     "guid": "5a10a399-62ad-416f-bffb-e16f545ec8eb",
     "name": "Bow Romantic",
     "category": "Standart",
@@ -304,6 +295,15 @@
     "type": "bow",
     "icon_path": "assets/icons/battle_pass/5a10a399-62ad-416f-bffb-e16f545ec8eb.png",
     "created_at": "2025-11-23T13:01:51.245235+00:00"
+  },
+  {
+    "guid": "4be76329-3d52-47b4-bbc9-0e5bddd1782c",
+    "name": "Bow Angel",
+    "category": "Standart",
+    "subcategory": null,
+    "type": "bow",
+    "icon_path": "assets/icons/Standart/4be76329-3d52-47b4-bbc9-0e5bddd1782c.png",
+    "created_at": "2025-11-23T13:02:14.964727+00:00"
   },
   {
     "guid": "44c76682-fce0-43e1-802d-cf258520f3b2",
